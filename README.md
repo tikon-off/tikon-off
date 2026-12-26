@@ -3,6 +3,11 @@
   <img src="assets/tikonoff-light.svg" alt="tikonoff" width="240">
 </picture>
 
+# Alex Tikonoff
+### Engineer, Product builder
+
+<br>
+
 Most of what I build comes back to one question: **who says so, and can you check it?**
 
 - **Now** · [Validité](https://validite.eu) checks supplier evidence before it reaches a Digital Product Passport. [Pilier](https://pilier.eu) is the open infrastructure for proving that evidence hasn't changed.
@@ -16,4 +21,6 @@ Also:
 - [asset-tracker](https://github.com/w3con/asset-tracker): serverless service that watches on-chain asset movements and reports them to Telegram.
 - [ipfs-cid-solidity](https://github.com/w3con/ipfs-cid-solidity): builds IPFS CIDv0 and CIDv1 inside a Solidity contract.
 
-Alex Tikonoff, engineer, New Zealand, Australia, France · [tikonoff.com](https://tikonoff.com) · [LinkedIn](https://www.linkedin.com/in/tikonoff)
+<hr>
+
+#### New Zealand, Australia, France · [tikonoff.com](https://tikonoff.com) · [LinkedIn](https://www.linkedin.com/in/tikonoff)
