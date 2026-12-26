@@ -3,8 +3,7 @@
   <img src="assets/tikonoff-light.svg" alt="tikonoff" width="240">
 </picture>
 
-# Alex Tikonoff
-### Engineer, Product builder
+**Alex Tikonoff** · engineer and product builder
 
 <br>
 
@@ -16,11 +15,11 @@ Most of what I build comes back to one question: **who says so, and can you chec
 
 Also:
 
-- [Inbox for Orca](https://github.com/stablyai/orca/pull/70189) (pull request): lets coding agents leave their owner questions that can wait, and get the answers back.
+- [Inbox for Orca](https://github.com/stablyai/orca/pull/70189) (pull request): coding agents can send notifications, and leave questions for their owner and get the answers back.
 - [token-staking](https://github.com/w3con/token-staking): an example staking implementation with time locks, pluggable reward strategies and tests.
 - [asset-tracker](https://github.com/w3con/asset-tracker): serverless service that watches on-chain asset movements and reports them to Telegram.
 - [ipfs-cid-solidity](https://github.com/w3con/ipfs-cid-solidity): builds IPFS CIDv0 and CIDv1 inside a Solidity contract.
 
 <hr>
 
-#### New Zealand, Australia, France · [tikonoff.com](https://tikonoff.com) · [LinkedIn](https://www.linkedin.com/in/tikonoff)
+**Available in France, New Zealand, Australia, or remotely** · [tikonoff.com](https://tikonoff.com) · [LinkedIn](https://www.linkedin.com/in/tikonoff)
