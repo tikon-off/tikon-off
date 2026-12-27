@@ -15,6 +15,7 @@ Most of what I build comes back to one question: **who says so, and can you chec
 
 Also:
 
+- [key-proxy](https://github.com/tikon-off/key-proxy): a Mac app that keeps API keys away from AI agents. Agents call a service through a local address, and the key is added on the way, so an agent never sees it.
 - [Inbox for Orca](https://github.com/stablyai/orca/pull/70189) (pull request): coding agents can send notifications, and leave questions for their owner and get the answers back.
 - [token-staking](https://github.com/tikon-off/token-staking): an example staking implementation with time locks, pluggable reward strategies and tests.
 - [asset-tracker](https://github.com/tikon-off/asset-tracker): serverless service that watches on-chain asset movements and reports them to Telegram.
